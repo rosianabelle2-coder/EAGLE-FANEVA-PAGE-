@@ -1,0 +1,6 @@
+{
+  "name": "EAGLE FANEVA PAGE",
+  "description": "Eagle Faneva Page - Réseau d'échange sécurisé de crypto-monnaie (USDT, BTC, etc.) vers Ariary et vice-versa à Madagascar avec un bot intelligent multilingue.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
